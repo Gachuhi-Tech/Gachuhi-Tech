@@ -33,6 +33,18 @@ I'm currently developing an **ESP32-based Smart Energy Monitor**, a real-time em
 - HTTP Server
 - Wi-Fi
 
+## 🎯 Engineering Goals
+
+I'm continuously improving my skills in:
+
+- Embedded Systems Engineering
+- Internet of Things (IoT)
+- Smart Energy Monitoring
+- Embedded Linux
+- PCB Design
+- Real-Time Embedded Software
+
+My goal is to design reliable embedded systems that solve practical engineering challenges through the integration of hardware and software.
 ### Web Technologies
 - HTML
 - CSS
