@@ -16,3 +16,30 @@ I'm currently developing an **ESP32-based Smart Energy Monitor**, a real-time em
 - 🌐 Built-in web dashboard for live monitoring
 - 🔒 Automatic protection against overvoltage, undervoltage, and overcurrent
 - 📡 IoT-ready architecture for future cloud integration
+
+## 🛠️ Technologies & Tools
+
+### Embedded Systems
+- ESP32
+- Arduino
+- Embedded C/C++
+
+### Electronics
+- Circuit Design
+- Proteus
+- Electronic Troubleshooting
+
+### IoT & Networking
+- HTTP Server
+- Wi-Fi
+
+### Web Technologies
+- HTML
+- CSS
+- JavaScript
+
+### Development Tools
+- Git
+- GitHub
+- Ubuntu Linux
+  
