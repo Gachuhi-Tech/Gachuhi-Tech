@@ -5,3 +5,14 @@ I'm an Electronics & Computer Technology student passionate about Embedded Syste
 I'm currently pursuing a Bachelor of Science in Electronics & Computer Technology at Mount Kenya University, building on my Diploma in Electrical & Electronics Engineering.
 
 I enjoy designing systems that combine electronics, embedded firmware, and modern web technologies to solve real-world engineering problems.
+
+## 🚀 Current Project
+
+I'm currently developing an **ESP32-based Smart Energy Monitor**, a real-time embedded system designed to monitor electrical parameters and protect connected loads.
+
+### Key Features
+- ⚡ Real-time voltage and current monitoring
+- 📊 Power, energy, and power factor measurement
+- 🌐 Built-in web dashboard for live monitoring
+- 🔒 Automatic protection against overvoltage, undervoltage, and overcurrent
+- 📡 IoT-ready architecture for future cloud integration
